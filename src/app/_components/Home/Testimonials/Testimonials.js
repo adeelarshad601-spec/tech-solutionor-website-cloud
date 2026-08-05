@@ -48,12 +48,12 @@ const Testimonials = () => {
 
   return (
     <div className="py-0 bg-white">
-      <div className="container mx-auto px-5 md:px-20">
-        <h1 className="text-center text-[38px] md:text-[48px] font-bold mb-16">
+      <div className="container mx-auto px-3 sm:px-5 md:px-20">
+        <h1 className="text-center text-[24px] sm:text-[32px] md:text-[48px] font-bold mb-8 sm:mb-12 md:mb-16">
           Customer <span className="text-[#43b949]">Reviews</span>
         </h1>
 
-        <div className="w-full max-w-[950px] flex flex-col md:flex-row gap-15 items-center justify md:ml-30 ">
+        <div className="w-full max-w-[950px] flex flex-col md:flex-row gap-8 sm:gap-12 md:gap-15 items-center justify md:ml-30 ">
           {/* Sidebar */}
           <div className="w-full md:w-[300px] flex flex-col items-center md:items-start space-y-4 pt-10">
             <div className="flex items-center gap-3">

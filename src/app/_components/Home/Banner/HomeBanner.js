@@ -71,11 +71,11 @@ const HomeBanner = () => {
       </div>
 
       {/* Main Content */}
-      <div className="relative z-10 grid grid-cols-2 md:grid-cols-2 top-6 items-center h-[35vh] -mt-10 md:h-[100vh] px-5 md:px-15 bg-transparent">
+      <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 top-6 items-center h-auto md:h-[100vh] px-3 sm:px-5 md:px-15 bg-transparent py-8 md:py-0">
         {/* Left Side Text */}
-        <div className="space-y-4 md:space-y-8">
-          <h1 className="text-[13px] md:text-[74px] font-[650] text-black leading-tight md:text-start">
-          Custom Web <span className='md:bg-[#D9D9D9] md:rounded-[20px] md:px-2 '>Development</span> & SEO<br className='block md:hidden'/> Services to Grow <br className=' hidden md:flex'/>Your Business
+        <div className="space-y-3 sm:space-y-4 md:space-y-8">
+          <h1 className="text-[24px] sm:text-[42px] md:text-[74px] font-[650] text-black leading-tight md:text-start">
+          Custom Web <span className='hidden sm:inline md:bg-[#D9D9D9] md:rounded-[20px] md:px-2 '>Development</span> & SEO<br className='block md:hidden'/> Services to Grow <br className='hidden md:flex'/>Your Business
           </h1>
           <p className="text-[#262323] hidden md:block text-[13px] md:text-[22px] text-center max-w-[700px] leading-[20px]">
             Serving businesses worldwide with tailored digital solutions, with a <br />strong focus on delivering high-impact results for companies across <br className=''/>the UAE.
@@ -95,25 +95,24 @@ const HomeBanner = () => {
             </button> */}
           </div>
 
-          <div className="flex md:hidden flex-row items-center  h-[60px] w-[200px] md:w-[450px] sm:flex-row justify-between  mt-8 bg-[#262323] py-[10px] px-3 rounded-[40px]">
-            <button className=" text-white bg-[#41b349] w-[78px] h-[30px] rounded-full text-[10px] font-semibold transition  hover:text-black hover:bg-white">
+          <div className="flex md:hidden flex-row items-center  h-auto w-full sm:w-auto sm:flex-row justify-between  mt-8 bg-[#262323] py-2 px-2 sm:py-[10px] sm:px-3 rounded-[40px]">
+            <button className=" text-white bg-[#41b349] w-auto px-3 sm:px-4 h-[30px] sm:h-[35px] rounded-full text-[9px] sm:text-[11px] font-semibold transition  hover:text-black hover:bg-white">
               Get POS
             </button>
             <hr className='hidden md:block w-[1px] h-[40px] bg-white text-white'/>
-            <button className="bg-[#41B349] text-white w-[90px] h-[30px] rounded-full text-[10px] font-semibold transition hover:text-black hover:bg-white">
+            <button className="bg-[#41B349] text-white w-auto px-3 sm:px-4 h-[30px] sm:h-[35px] rounded-full text-[9px] sm:text-[11px] font-semibold transition hover:text-black hover:bg-white">
               Get A Quote
             </button>
           </div>
         </div>
 
         {/* Right Side Image with Green Background */}
-        <div className=" md:flex justify-center items-center relative md:min-h-[500px] md:mt-0 -mt-5">
-          <div className="absolute right-20 top-0 h-[250px] w-[200px] md:h-[650px] md:w-[75%] bg-[#41B349] -mt-25" style={{borderRadius: "0px 0px 50% 50%"}}></div>
+        <div className="flex justify-center items-center relative h-[250px] sm:h-[350px] md:min-h-[500px] md:mt-0 mt-8">
+          <div className="absolute right-10 sm:right-20 top-0 h-[200px] w-[150px] sm:h-[350px] sm:w-[250px] md:h-[650px] md:w-[75%] bg-[#41B349]" style={{borderRadius: "0px 0px 50% 50%"}}></div>
           <Image
             src={BannerImage}
             alt="Illustration"
-            className="relative z-10 w-[200px] h-[200px] md:w-[460px] md:h-[500px] ml-0 md:ml-10 -mt-15"
-            style={{ marginRight: "40px" }}
+            className="relative z-10 w-[150px] h-[150px] sm:w-[280px] sm:h-[280px] md:w-[460px] md:h-[500px]"
           />
         </div>
       </div>

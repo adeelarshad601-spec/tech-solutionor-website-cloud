@@ -34,17 +34,17 @@ const GoodServices = () => {
     }, []);
 
     return (
-        <div className='mt-15'>
-            <div className="goodservices-top px-5 md:pl-6 flex flex-col md:flex-row items-center md:items-start justify-between scale-105">
-                <div className="comma  md:mt-10">
-                    <Image src={Comma} alt="img" width={800} height={800} className='w-[100px] h-[80px] md:w-[120px] md:h-[102px] md:ml-10' />
+        <div className='mt-8 sm:mt-12 md:mt-15'>
+            <div className="goodservices-top px-3 sm:px-5 md:pl-6 flex flex-col md:flex-row items-center md:items-start justify-between scale-100 md:scale-105">
+                <div className="comma md:mt-10 hidden sm:block">
+                    <Image src={Comma} alt="img" width={800} height={800} className='w-[80px] h-[60px] sm:w-[100px] sm:h-[80px] md:w-[120px] md:h-[102px] md:ml-10' />
                 </div>
-                <div className="info md:w-[1150px] ">
-                    <h1 className='text-center text-[45px] tracking-wide font-[600] font-bold text-[#43b44a] leading-[55px] '>You Can Rely on Us for <br />
+                <div className="info w-full md:w-[1150px] ">
+                    <h1 className='text-center text-[24px] sm:text-[32px] md:text-[45px] tracking-wide font-[600] font-bold text-[#43b44a] leading-[32px] sm:leading-[42px] md:leading-[55px] '>You Can Rely on Us for <br />
                         <span className='text-black  md:mt-3'>High-Quality Digital & IT Services</span>
                     </h1>
-                    <p className='text-justify text-black md:text-[18px] font-[500] leading-[28px] mt-5 '>TECHSOLUTIONOR was founded to address the growing demand for <span className='font-bold '>expert IT advisory, web development, and digital solutions</span> for businesses worldwide. Our mission is to help companies improve efficiency, maximize productivity, and achieve sustainable growth through <span className="font-bold">cutting-edge technology and data-driven strategies.</span></p>
-                    <p className='text-justify text-black text-[17px] font-[500] leading-[25px] mt-5'>We believe in long-term partnerships, not one-time projects. By understanding your business challenges, goals, and market, especially within the <span className='font-bold'>UAE and global landscape,</span> we deliver customized solutions that drive real results. Partner with TECHSOLUTIONOR to innovate, scale, and stay ahead in a competitive digital world.</p>
+                    <p className='text-justify text-black text-[12px] sm:text-[16px] md:text-[18px] font-[500] leading-[20px] sm:leading-[24px] md:leading-[28px] mt-3 sm:mt-5 '>TECHSOLUTIONOR was founded to address the growing demand for <span className='font-bold '>expert IT advisory, web development, and digital solutions</span> for businesses worldwide. Our mission is to help companies improve efficiency, maximize productivity, and achieve sustainable growth through <span className="font-bold">cutting-edge technology and data-driven strategies.</span></p>
+                    <p className='text-justify text-black text-[12px] sm:text-[15px] md:text-[17px] font-[500] leading-[20px] sm:leading-[22px] md:leading-[25px] mt-3 sm:mt-5'>We believe in long-term partnerships, not one-time projects. By understanding your business challenges, goals, and market, especially within the <span className='font-bold'>UAE and global landscape,</span> we deliver customized solutions that drive real results. Partner with TECHSOLUTIONOR to innovate, scale, and stay ahead in a competitive digital world.</p>
                 </div>
                 <div className="eclipse md:block hidden mr-5">
                     <Image src={Eclipse} alt="img" width={800} height={800} className='w-[40px] h-[40px] md:w-[118px] md:h-[298px] ' />

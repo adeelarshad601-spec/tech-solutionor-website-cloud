@@ -49,15 +49,15 @@ const Counter = () => {
   }, [inView]);
 
   return (
-    <div ref={ref} className='w-full h-auto md:h-[148px] py-5 md:py-0 bg-[#41b349] flex flex-col md:flex-row items-center justify-center mt-20 md:mt-40'>
-      <div className="w-full max-w-[1200px] grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-0 text-center">
+    <div ref={ref} className='w-full h-auto md:h-[148px] py-5 md:py-0 bg-[#41b349] flex flex-col md:flex-row items-center justify-center mt-8 sm:mt-15 md:mt-20 md:mt-40'>
+      <div className="w-full max-w-[1200px] grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 md:gap-0 text-center px-3 sm:px-5">
         {counters.map((counter, idx) => (
           <div key={counter.label} className="flex flex-col items-center justify-center">
-            <span className="text-white text-[48px] md:text-[48px] font-[700] leading-none">
+            <span className="text-white text-[32px] sm:text-[40px] md:text-[48px] font-[700] leading-none">
               {counts[idx]}
               {counter.suffix}
             </span>
-            <span className="text-white text-[20px]  mt-4">{counter.label}</span>
+            <span className="text-white text-[14px] sm:text-[18px] md:text-[20px]  mt-2 sm:mt-3 md:mt-4">{counter.label}</span>
           </div>
         ))}
       </div>
